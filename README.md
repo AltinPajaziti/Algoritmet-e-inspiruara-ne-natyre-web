@@ -9,7 +9,6 @@
 | **Asistent** | MSc. Labeat Arbneshi |
 | **Viti akademik** | 2025/26 |
 
-![Logo UP](https://uni-pr.edu/images/logosmall.png)
 
 ---
 
